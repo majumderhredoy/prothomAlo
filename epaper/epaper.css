@@ -1,0 +1,121 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Noto Serif Bengali", serif;
+}
+
+body {
+    background: #fff;
+    color: #111;
+}
+
+/* TOP */
+.menu-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 40px;
+    border-bottom: 1px solid #ddd;
+}
+
+.logo {
+    height: 42px;
+}
+
+.close {
+    font-size: 30px;
+    text-decoration: none;
+    color: #000;
+}
+
+/* LAYOUT */
+.menu-wrapper {
+    display: grid;
+    grid-template-columns: 3.2fr 1.2fr;
+    padding: 25px 40px;
+    gap: 40px;
+}
+
+/* LEFT */
+.menu-block {
+    border-bottom: 1px solid #eee;
+    padding: 14px 0;
+}
+
+.menu-block h4 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.menu-block h4 span {
+    color: red;
+    margin-left: 6px;
+}
+
+.links a {
+    display: inline-block;
+    margin-right: 18px;
+    margin-bottom: 8px;
+    font-size: 15px;
+    text-decoration: none;
+    color: #333;
+}
+
+.links a:hover {
+    color: #d71920;
+}
+
+/* RIGHT */
+.menu-right {
+    border-left: 1px solid #ddd;
+    padding-left: 25px;
+}
+
+.btn {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    background: #fff;
+    border: 1px solid #ccc;
+    cursor: pointer;
+}
+
+.divider {
+    height: 1px;
+    background: #eee;
+    margin: 18px 0;
+}
+
+.menu-right h5 {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.socials span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border: 1px solid #ccc;
+    border-radius: 50%;
+    margin-right: 8px;
+    font-weight: bold;
+}
+
+.menu-right img {
+    width: 150px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.initiatives span {
+    display: inline-block;
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin: 6px 6px 0 0;
+    font-size: 13px;
+}
